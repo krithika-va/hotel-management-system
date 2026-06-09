@@ -4,7 +4,7 @@
 ### A Robust Desktop Application for Hotel Administration
 
 
-[View Code](https://github.com/krithika-va/hotel-management-system) • [Connect on LinkedIn](https://linkedin.com/in/krithika-v04042005)
+[Connect on LinkedIn](https://linkedin.com/in/krithika-v04042005)
 
 </div>
 
@@ -16,7 +16,6 @@ The **Hotel Management System** is a desktop-based GUI application designed to s
 * **Timeline:** Sep 2024 – Nov 2024
 * **Domain:** Application Development / Software Engineering
 
----
 
 ## ✨ Key Features
 * **🛏️ Room Reservations:** Efficiently book specific rooms and track check-in/check-out timelines.
@@ -25,12 +24,11 @@ The **Hotel Management System** is a desktop-based GUI application designed to s
 * **📅 Event Scheduling:** Dedicated module for managing banquet halls and hotel event spaces.
 * **✅ Conflict Resolution:** Automated logic to detect and prevent overlapping bookings.
 
----
 
 ## 🛠️ Tech Stack
 | Component | Technology |
 | :--- | :--- |
-| **Language** | Python 3.x |
+| **Language** | Python 3.12 |
 | **GUI Framework** | Tkinter |
 | **IDE** | VS Code |
 
